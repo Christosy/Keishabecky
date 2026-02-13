@@ -1,54 +1,325 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2575.3">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Keisha ❤️</title>
+  <style>
+    :root {
+      --bg: #1a0f1f;
+      --card: #2a1732;
+      --accent: #ff6fb5;
+      --accent-2: #ffd166;
+      --text: #fff7fb;
+      --muted: #d8c5d3;
+      --good: #86efac;
+      --bad: #fca5a5;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: radial-gradient(circle at top, #321a3d, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 1rem;
+    }
+
+    .app {
+      width: min(920px, 100%);
+      background: color-mix(in srgb, var(--card) 92%, black 8%);
+      border: 1px solid #ffffff1f;
+      border-radius: 20px;
+      box-shadow: 0 20px 45px #00000055;
+      padding: 1.25rem;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+    }
+
+    h1 { margin: 0; font-size: clamp(1.2rem, 2.6vw, 2rem); }
+    .status { color: var(--muted); font-size: 0.95rem; }
+
+    .slide {
+      background: #ffffff08;
+      border: 1px solid #ffffff1f;
+      border-radius: 16px;
+      padding: 1rem;
+      min-height: 420px;
+      display: grid;
+      gap: 0.75rem;
+      align-content: start;
+    }
+
+    .photo {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 14px;
+      border: 1px dashed #ffffff44;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #ffffff12, #ffffff05);
+      color: var(--muted);
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .caption {
+      background: #00000022;
+      border-radius: 10px;
+      padding: 0.6rem 0.8rem;
+      color: #ffe5f2;
+    }
+
+    .controls {
+      margin-top: 1rem;
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    button {
+      border: 0;
+      border-radius: 999px;
+      padding: 0.65rem 1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .primary { background: var(--accent); color: #3b0b25; }
+    .secondary { background: #ffffff18; color: var(--text); border: 1px solid #ffffff30; }
+
+    .puzzle {
+      background: #00000020;
+      border: 1px solid #ffffff1f;
+      border-radius: 12px;
+      padding: 0.8rem;
+      display: grid;
+      gap: 0.6rem;
+    }
+
+    .puzzle input {
+      border: 1px solid #ffffff38;
+      background: #130a17;
+      color: var(--text);
+      padding: 0.55rem 0.7rem;
+      border-radius: 8px;
+      width: 180px;
+      max-width: 100%;
+    }
+
+    .message { font-weight: 700; }
+    .good { color: var(--good); }
+    .bad { color: var(--bad); }
+    .hidden { display: none; }
+    small { color: var(--muted); }
+    code { background: #ffffff14; padding: 0.1rem 0.35rem; border-radius: 6px; }
   </style>
 </head>
 <body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="en"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Step-by-Step Prize Hunt&lt;/title&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>#content { margin-bottom: 20px; font-size: 24px; font-weight: bold; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>button { padding: 10px 20px; font-size: 16px; cursor: pointer; }</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="content"&gt;Welcome to Step 1! Click "Next" to continue.&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="nextStep()"&gt;Next&lt;/button&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const steps = [</p>
-<p class="p1"><span class="Apple-converted-space">            </span>"Welcome to Step 1! Click 'Next' to continue.",</p>
-<p class="p1"><span class="Apple-converted-space">            </span>"You're doing great! This is Step 2.",</p>
-<p class="p1"><span class="Apple-converted-space">            </span>"Almost there! This is Step 3.",</p>
-<p class="p1"><span class="Apple-converted-space">            </span>"Congratulations! You've reached the prize 🎉"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>let currentStep = 0;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function nextStep() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>currentStep++;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (currentStep &lt; steps.length) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById("content").innerText = steps[currentStep];</p>
-<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById("content").innerText = "🎉 Congratulations! 🎉";</p>
-<p class="p1"><span class="Apple-converted-space">                </span>document.querySelector("button").style.display = "none"; // Hide the button</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+  <main class="app">
+    <section class="header">
+      <h1>For Keisha ❤️ Memory Slideshow</h1>
+      <div class="status" id="status"></div>
+    </section>
+
+    <section class="slide">
+      <h2 id="chapterTitle"></h2>
+      <div class="photo" id="photoArea"></div>
+      <div class="caption" id="caption"></div>
+
+      <div class="puzzle hidden" id="puzzleCard">
+        <strong id="puzzlePrompt"></strong>
+        <label>
+          <span class="hidden" id="puzzleHint"></span>
+          <br />
+          <input id="answerInput" type="text" placeholder="Type your answer" />
+        </label>
+        <div class="controls">
+          <button class="secondary" id="submitAnswer">Unlock Chapter</button>
+          <span class="message" id="feedback"></span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="secondary" id="prevBtn">← Previous</button>
+        <button class="primary" id="nextBtn">Next →</button>
+        <button class="secondary" id="resetBtn">Reset Progress</button>
+      </div>
+      <small>
+        I couldn’t detect uploaded images in this repo, so this version uses placeholders.
+        Add your files to an <code>images/</code> folder and replace each <code>photo</code> path in the script.
+      </small>
+    </section>
+  </main>
+
+  <script>
+    const chapters = [
+      {
+        title: "Welcome 💖",
+        slides: [
+          { photo: "placeholder", caption: "Hey Keisha, this little journey is just for you." },
+          { photo: "placeholder", caption: "Every chapter is a memory, and every puzzle opens the next." }
+        ]
+      },
+      {
+        title: "How We Met ✨",
+        slides: [
+          { photo: "placeholder", caption: "The day everything changed in the best way." },
+          { photo: "placeholder", caption: "I still smile thinking about this beginning." }
+        ],
+        puzzle: {
+          prompt: "Puzzle 1: What is my favorite word for you?",
+          hint: "Hint: It's your name.",
+          answers: ["keisha"]
+        }
+      },
+      {
+        title: "Best Moments 📸",
+        slides: [
+          { photo: "placeholder", caption: "Tiny moments, huge happiness." },
+          { photo: "placeholder", caption: "I love every laugh we share." }
+        ],
+        puzzle: {
+          prompt: "Puzzle 2: Enter our love passcode",
+          hint: "Hint: Replace with your meaningful date (example: 1208)",
+          answers: ["1208"]
+        }
+      },
+      {
+        title: "Final Reveal 💌",
+        slides: [
+          { photo: "placeholder", caption: "Thank you for being the best part of my life." },
+          { photo: "placeholder", caption: "I love you, Keisha ❤️" }
+        ]
+      }
+    ];
+
+    const state = {
+      chapter: 0,
+      slide: 0,
+      unlockedChapter: Number(localStorage.getItem("keishaUnlockedChapter") || 0)
+    };
+
+    const chapterTitle = document.getElementById("chapterTitle");
+    const photoArea = document.getElementById("photoArea");
+    const caption = document.getElementById("caption");
+    const status = document.getElementById("status");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const resetBtn = document.getElementById("resetBtn");
+
+    const puzzleCard = document.getElementById("puzzleCard");
+    const puzzlePrompt = document.getElementById("puzzlePrompt");
+    const puzzleHint = document.getElementById("puzzleHint");
+    const answerInput = document.getElementById("answerInput");
+    const submitAnswer = document.getElementById("submitAnswer");
+    const feedback = document.getElementById("feedback");
+
+    function render() {
+      const chapter = chapters[state.chapter];
+      const item = chapter.slides[state.slide];
+
+      chapterTitle.textContent = chapter.title;
+      photoArea.innerHTML = item.photo === "placeholder"
+        ? `<div>📷 Photo slot ${state.slide + 1}<br/>Add your real photo path in script</div>`
+        : `<img alt="Memory photo" src="${item.photo}" style="width:100%;height:100%;object-fit:cover;border-radius:12px;"/>`;
+      caption.textContent = item.caption;
+
+      const atStart = state.chapter === 0 && state.slide === 0;
+      const atChapterEnd = state.slide === chapter.slides.length - 1;
+      const hasPuzzle = Boolean(chapter.puzzle);
+      const lockedByPuzzle = hasPuzzle && state.chapter >= state.unlockedChapter;
+
+      prevBtn.disabled = atStart;
+
+      if (atChapterEnd && lockedByPuzzle) {
+        puzzleCard.classList.remove("hidden");
+        puzzlePrompt.textContent = chapter.puzzle.prompt;
+        puzzleHint.textContent = chapter.puzzle.hint || "";
+        puzzleHint.classList.toggle("hidden", !chapter.puzzle.hint);
+        nextBtn.disabled = true;
+      } else {
+        puzzleCard.classList.add("hidden");
+        nextBtn.disabled = false;
+      }
+
+      status.textContent = `Chapter ${state.chapter + 1}/${chapters.length} • Slide ${state.slide + 1}/${chapter.slides.length}`;
+    }
+
+    function previous() {
+      if (state.slide > 0) {
+        state.slide -= 1;
+      } else if (state.chapter > 0) {
+        state.chapter -= 1;
+        state.slide = chapters[state.chapter].slides.length - 1;
+      }
+      feedback.textContent = "";
+      render();
+    }
+
+    function next() {
+      const chapter = chapters[state.chapter];
+      if (state.slide < chapter.slides.length - 1) {
+        state.slide += 1;
+      } else if (state.chapter < chapters.length - 1) {
+        const nextChapter = state.chapter + 1;
+        if (nextChapter > state.unlockedChapter) {
+          return;
+        }
+        state.chapter = nextChapter;
+        state.slide = 0;
+      }
+      feedback.textContent = "";
+      render();
+    }
+
+    function unlockChapter() {
+      const chapter = chapters[state.chapter];
+      if (!chapter.puzzle) return;
+
+      const guess = answerInput.value.trim().toLowerCase();
+      const ok = chapter.puzzle.answers.map(x => x.toLowerCase()).includes(guess);
+
+      feedback.className = "message " + (ok ? "good" : "bad");
+      feedback.textContent = ok ? "Unlocked! Tap Next 💕" : "Not quite. Try again 💭";
+
+      if (ok) {
+        state.unlockedChapter = Math.max(state.unlockedChapter, state.chapter + 1);
+        localStorage.setItem("keishaUnlockedChapter", String(state.unlockedChapter));
+        nextBtn.disabled = false;
+        answerInput.value = "";
+      }
+    }
+
+    prevBtn.addEventListener("click", previous);
+    nextBtn.addEventListener("click", next);
+    resetBtn.addEventListener("click", () => {
+      localStorage.removeItem("keishaUnlockedChapter");
+      state.chapter = 0;
+      state.slide = 0;
+      state.unlockedChapter = 0;
+      feedback.textContent = "Progress reset.";
+      feedback.className = "message good";
+      render();
+    });
+    submitAnswer.addEventListener("click", unlockChapter);
+    answerInput.addEventListener("keydown", (event) => {
+      if (event.key === "Enter") unlockChapter();
+    });
+
+    render();
+  </script>
 </body>
 </html>
